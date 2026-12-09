@@ -145,8 +145,9 @@ or copies the installer.
 
 1. Draft and pre-release entries are discarded.
 2. The newest stable release becomes the primary download.
-3. The first asset ending in `.msi`, `.zip` or `.exe` with a positive size is
-   selected and its URL must be `https://github.com/asoala3/NEXUS-Website/releases/download/...`.
+3. Windows assets are ranked so the Setup EXE (`*Setup*.exe`) is preferred,
+   then `.msi`, then any other `.exe`, then `.zip`. The selected URL must be
+   `https://github.com/asoala3/NEXUS-Website/releases/download/...`.
 4. Version, date, size, notes and the SHA-256 digest (when GitHub exposes one,
    otherwise a 64-character checksum written in the release notes) are rendered.
 5. Older stable releases fill the history and changelog sections.

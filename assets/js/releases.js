@@ -8,7 +8,16 @@
   const CACHE_KEY = "nexus.releases.v1." + REPO;
   const CACHE_TTL = 10 * 60 * 1000;
   const WINDOWS_EXT = [".msi", ".zip", ".exe"];
-  const EXT_PRIORITY = { ".msi": 4, ".zip": 3, ".exe": 2 };
+  /* Setup EXE is the preferred download; ZIP stays supported as a fallback. */
+  const SETUP_NAME = /(setup|installer)/i;
+
+  function assetRank(asset) {
+    const name = String(asset.name || "").toLowerCase();
+    if (name.endsWith(".exe")) return SETUP_NAME.test(name) ? 4 : 2;
+    if (name.endsWith(".msi")) return 3;
+    if (name.endsWith(".zip")) return 1;
+    return 0;
+  }
 
   let state = { status: "loading", releases: [], error: null };
   let controller = null;
@@ -59,10 +68,8 @@
       })
       .filter((asset) => trustedURL(asset.browser_download_url))
       .sort((a, b) => {
-        const extA = WINDOWS_EXT.find((ext) => String(a.name).toLowerCase().endsWith(ext)) || "";
-        const extB = WINDOWS_EXT.find((ext) => String(b.name).toLowerCase().endsWith(ext)) || "";
-        const score = (EXT_PRIORITY[extB] || 0) - (EXT_PRIORITY[extA] || 0);
-        return score !== 0 ? score : Number(b.size) - Number(a.size);
+        const rank = assetRank(b) - assetRank(a);
+        return rank !== 0 ? rank : Number(b.size) - Number(a.size);
       });
     return candidates[0] || null;
   }
