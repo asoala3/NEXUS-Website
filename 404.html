@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — NEXUS Game Booster</title>
+  <meta name="description" content="The page you requested does not exist. Return to the NEXUS home page.">
+  <meta name="theme-color" content="#05070d">
+  <meta name="robots" content="noindex, follow">
+  <base href="/NEXUS-Website/">
+  <link rel="canonical" href="https://asoala3.github.io/NEXUS-Website/404.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NEXUS Game Booster">
+  <meta property="og:title" content="Page not found — NEXUS Game Booster">
+  <meta property="og:description" content="The page you requested does not exist. Return to the NEXUS home page.">
+  <meta property="og:image" content="https://asoala3.github.io/NEXUS-Website/assets/img/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/img/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/icon-192.png">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search).get("lang");
+        var saved = localStorage.getItem("nexus.lang");
+        var lang = q === "ar" || q === "en" ? q : (saved === "ar" || saved === "en" ? saved : "en");
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      } catch (e) {}
+    })();
+  </script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body data-page="notfound">
+  <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+
+  <header class="site-header is-scrolled">
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="NEXUS Game Booster home">
+        <img src="assets/img/logo.png" alt="" width="34" height="34">
+        <span class="brand-text"><span class="brand-name">NEXUS</span><span class="brand-sub">GAME BOOSTER</span></span>
+      </a>
+      <nav class="nav-links" id="site-nav" data-nav-links aria-label="Primary">
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="features.html" data-i18n="nav.features">Features</a>
+        <a href="downloads.html" data-i18n="nav.downloads">Downloads</a>
+        <a href="premium.html" data-i18n="nav.premium">Premium</a>
+        <a href="docs.html" data-i18n="nav.docs">Docs</a>
+        <a href="support.html" data-i18n="nav.support">Support</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang-btn="ar" aria-pressed="false">العربية</button>
+        </div>
+        <a class="btn btn-primary btn-sm" href="downloads.html"><span class="icon" data-icon="download"></span><span data-i18n="nav.downloadBtn">Download</span></a>
+      </div>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="error-page">
+      <div class="container">
+        <div class="error-card" data-reveal>
+          <span class="eyebrow"><span class="dot"></span>HTTP 404</span>
+          <div class="error-code mt-16">404</div>
+          <h1 class="mt-16" data-i18n="nf.title">This page drifted off the grid.</h1>
+          <p class="lead mt-16" data-i18n="nf.body">The address does not match a page on the NEXUS site. Head home, or jump straight to the downloads or documentation.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="index.html"><span class="icon" data-icon="arrow"></span><span data-i18n="common.backHome">Back to home</span></a>
+            <a class="btn btn-secondary" href="downloads.html"><span class="icon" data-icon="download"></span><span data-i18n="nf.downloads">Go to downloads</span></a>
+            <a class="btn btn-ghost" href="docs.html"><span class="icon" data-icon="book"></span><span data-i18n="nf.docs">Open documentation</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0">
+        <span data-i18n="footer.copyright">© 2026 Nexus Labs. All rights reserved.</span>
+        <span class="legal"><span data-i18n="footer.built">Built for Windows 10 and 11</span></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

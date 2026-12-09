@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Documentation — NEXUS Game Booster</title>
+  <meta name="description" content="Install NEXUS, run your first boost, use automation, activate a license and troubleshoot common issues.">
+  <meta name="theme-color" content="#05070d">
+  <link rel="canonical" href="https://asoala3.github.io/NEXUS-Website/docs.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="NEXUS Game Booster">
+  <meta property="og:title" content="Documentation — NEXUS Game Booster">
+  <meta property="og:description" content="Installation, first launch, boost behavior, automation, licensing and troubleshooting.">
+  <meta property="og:url" content="https://asoala3.github.io/NEXUS-Website/docs.html">
+  <meta property="og:image" content="https://asoala3.github.io/NEXUS-Website/assets/img/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/img/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/icon-192.png">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search).get("lang");
+        var saved = localStorage.getItem("nexus.lang");
+        var lang = q === "ar" || q === "en" ? q : (saved === "ar" || saved === "en" ? saved : "en");
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      } catch (e) {}
+    })();
+  </script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body data-page="docs">
+  <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="NEXUS Game Booster home">
+        <img src="assets/img/logo.png" alt="" width="34" height="34">
+        <span class="brand-text"><span class="brand-name">NEXUS</span><span class="brand-sub">GAME BOOSTER</span></span>
+      </a>
+      <nav class="nav-links" id="site-nav" data-nav-links aria-label="Primary">
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="features.html" data-i18n="nav.features">Features</a>
+        <a href="downloads.html" data-i18n="nav.downloads">Downloads</a>
+        <a href="premium.html" data-i18n="nav.premium">Premium</a>
+        <a href="docs.html" class="is-active" data-i18n="nav.docs">Docs</a>
+        <a href="support.html" data-i18n="nav.support">Support</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang-btn="ar" aria-pressed="false">العربية</button>
+        </div>
+        <a class="btn btn-primary btn-sm" href="downloads.html"><span class="icon" data-icon="download"></span><span data-i18n="nav.downloadBtn">Download</span></a>
+      </div>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html" data-i18n="nav.home">Home</a><span class="sep">/</span><span data-i18n="nav.docs">Docs</span></nav>
+        <span class="eyebrow"><span class="dot"></span><span data-i18n="docs.eyebrow">Documentation</span></span>
+        <h1 class="mt-16" data-i18n="docs.title">Set up once. Understand everything.</h1>
+        <p class="lead mt-16" data-i18n="docs.lead">Installation, first launch, boost behavior, automation, licensing and troubleshooting — written against the current build, not a future roadmap.</p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container docs-layout">
+        <aside class="docs-side" aria-label="Documentation sections">
+          <div class="side-group">
+            <h4 data-i18n="docs.groupStart">Getting started</h4>
+            <a href="#install" data-i18n="docs.installTitle">Installation</a>
+            <a href="#first" data-i18n="docs.firstTitle">First launch</a>
+          </div>
+          <div class="side-group">
+            <h4 data-i18n="docs.groupUse">Using NEXUS</h4>
+            <a href="#boost" data-i18n="docs.boostTitle">Using Game Boost</a>
+            <a href="#automation" data-i18n="docs.automationTitle">Automation</a>
+          </div>
+          <div class="side-group">
+            <h4 data-i18n="docs.groupLicense">Licensing</h4>
+            <a href="#license" data-i18n="docs.licenseTitle">License activation</a>
+            <a href="#offline" data-i18n="docs.offlineTitle">Trial and offline lease</a>
+          </div>
+          <div class="side-group">
+            <h4 data-i18n="docs.groupHelp">Help</h4>
+            <a href="#trouble" data-i18n="docs.troubleTitle">Troubleshooting</a>
+            <a href="#data" data-i18n="docs.dataTitle">Data and privacy</a>
+            <a href="#faq" data-i18n="docs.faqTitle">Quick answers</a>
+          </div>
+        </aside>
+
+        <div>
+          <article class="doc-block" id="install">
+            <h2 data-i18n="docs.installTitle">Installation</h2>
+            <p data-i18n="docs.installP1">NEXUS ships as a Windows package from GitHub Releases. The packaged build contains the application and its runtime; you do not need Python to run it.</p>
+            <ol>
+              <li data-i18n="docs.install1">Download the latest Windows package from the Downloads page.</li>
+              <li data-i18n="docs.install2">Verify the SHA-256 checksum shown on the release when one is published.</li>
+              <li data-i18n="docs.install3">Extract the archive to a folder you control, for example C:\Games\NEXUS.</li>
+              <li data-i18n="docs.install4">Run NexusGameBooster.exe. Windows SmartScreen may warn because the build is not code-signed; choose More info, then Run anyway only if you trust the file and the checksum matches.</li>
+            </ol>
+            <div class="callout"><strong data-i18n="docs.installTitle">Installation</strong><br><span data-i18n="docs.installNote">Do not run the executable from inside the archive preview. Extract it first so its dependencies sit beside the EXE.</span></div>
+          </article>
+
+          <article class="doc-block" id="first">
+            <h2 data-i18n="docs.firstTitle">First launch</h2>
+            <p data-i18n="docs.firstP1">NEXUS may request administrator rights for power-plan and TCP tuning. You can launch with --no-elevate to stay unelevated; steps that need elevation will report that they were skipped rather than failing silently.</p>
+            <ol>
+              <li data-i18n="docs.first1">Let the dashboard settle for a few seconds while sensors initialize.</li>
+              <li data-i18n="docs.first2">Optional: start LibreHardwareMonitor for CPU die temperatures and PresentMon for FPS capture.</li>
+              <li data-i18n="docs.first3">Pick a profile on the Boost page, then run one boost before changing anything else.</li>
+              <li data-i18n="docs.first4">Open Settings to choose language, animation behavior and whether NEXUS starts with Windows.</li>
+            </ol>
+          </article>
+
+          <article class="doc-block" id="boost">
+            <h2 data-i18n="docs.boostTitle">Using Game Boost</h2>
+            <p data-i18n="docs.boostP1">A boost applies only the steps available for the selected profile and the current permissions. Each step reports its own result instead of claiming a blanket success.</p>
+            <ol>
+              <li data-i18n="docs.boost1">Choose Safe, Balanced, Maximum or a custom profile.</li>
+              <li data-i18n="docs.boost2">Press Boost Now and watch the step list. Elevation prompts may appear.</li>
+              <li data-i18n="docs.boost3">When the session ends, read the before/after table on the Boost or Report page.</li>
+              <li data-i18n="docs.boost4">Press Restore to return the saved power plan, registry values and process priorities.</li>
+            </ol>
+            <div class="callout warn"><span data-i18n="docs.boostNote">RAM cleanup calls EmptyWorkingSet on user-owned, non-critical processes. It closes nothing. Game Mode changes background-capture behavior for the session.</span></div>
+          </article>
+
+          <article class="doc-block" id="automation">
+            <h2 data-i18n="docs.automationTitle">Automation</h2>
+            <p data-i18n="docs.automationP1">Automation is a Premium capability. A profile can run when a selected game starts or exits, or on a schedule. The engine records every verified action and keeps an execution history.</p>
+            <ol>
+              <li data-i18n="docs.automation1">Open Automation and create a profile with the steps you want.</li>
+              <li data-i18n="docs.automation2">Bind it to an application start or exit trigger, or add a schedule rule.</li>
+              <li data-i18n="docs.automation3">Enable Launch automation and review active sessions.</li>
+              <li data-i18n="docs.automation4">Use Restore now on a session or run the global restore from Boost when you are finished.</li>
+            </ol>
+            <div class="callout"><span data-i18n="docs.automationNote">Automation is gated by the Premium entitlement. Without a verified license the page explains that Premium is required.</span></div>
+          </article>
+
+          <article class="doc-block" id="license">
+            <h2 data-i18n="docs.licenseTitle">License activation</h2>
+            <p data-i18n="docs.licenseP1">Premium keys are issued through the official Discord. The desktop app verifies the signed entitlement with the NEXUS licensing service; the website never handles keys or license data.</p>
+            <ol>
+              <li data-i18n="docs.license1">Obtain a key through the official Discord ticket flow.</li>
+              <li data-i18n="docs.license2">Open Premium in NEXUS.</li>
+              <li data-i18n="docs.license3">Paste the key into the activation field and press Activate.</li>
+              <li data-i18n="docs.license4">Confirm that the status changes to Premium active and the device row shows this PC.</li>
+            </ol>
+            <div class="callout warn"><span data-i18n="docs.licenseNote">A key is bound to one device. If activation reports that the license is bound to another device, contact support through Discord to release the binding.</span></div>
+          </article>
+
+          <article class="doc-block" id="offline">
+            <h2 data-i18n="docs.offlineTitle">Trial and offline lease</h2>
+            <p data-i18n="docs.offlineP1">A new installation can start one 7-day Premium trial per device. Both the trial and paid licenses carry a 72-hour offline lease after a successful server verification.</p>
+            <ul>
+              <li data-i18n="docs.offline1">Inside the lease, the app works without a network connection.</li>
+              <li data-i18n="docs.offline2">After 72 hours, Premium requires a successful refresh with the licensing server.</li>
+              <li data-i18n="docs.offline3">If the server is unreachable, a still-valid cached entitlement stays usable until its lease expires.</li>
+              <li data-i18n="docs.offline4">The app never turns a missing or tampered token into Premium.</li>
+            </ul>
+          </article>
+
+          <article class="doc-block" id="trouble">
+            <h2 data-i18n="docs.troubleTitle">Troubleshooting</h2>
+            <p data-i18n="docs.troubleP1">Start with the log at %APPDATA%\NexusGameBooster\logs\nexus.log. It records errors without license keys or secrets.</p>
+            <ul>
+              <li data-i18n="docs.trouble1">UAC cancelled or nothing happens: launch once with --no-elevate to confirm the app opens, then allow elevation for tuning.</li>
+              <li data-i18n="docs.trouble2">CPU temperature unavailable: install LibreHardwareMonitor, enable its WMI provider and restart NEXUS.</li>
+              <li data-i18n="docs.trouble3">FPS shows --: install PresentMon, point NEXUS at it from Tools, start a game and press Start.</li>
+              <li data-i18n="docs.trouble4">A game is missing: add its .exe manually on Games, or run Scan after installing it.</li>
+              <li data-i18n="docs.trouble5">A tweak looks wrong: open Boost and press Restore to return the saved state.</li>
+            </ul>
+          </article>
+
+          <article class="doc-block" id="data">
+            <h2 data-i18n="docs.dataTitle">Data and privacy</h2>
+            <p data-i18n="docs.dataP1">NEXUS keeps settings, history and the restore snapshot locally under %APPDATA%\NexusGameBooster. License state is stored in a local file; no license key is written to browser storage.</p>
+            <ul>
+              <li data-i18n="docs.data1">state.json — preferences, profiles, history, manual games and overlay position.</li>
+              <li data-i18n="docs.data2">restore_snapshot.json — the active rollback snapshot, only while tuning is applied.</li>
+              <li data-i18n="docs.data3">logs\nexus.log — rotating application log, 2.5 MB × 3.</li>
+              <li data-i18n="docs.data4">license.json — the signed entitlement and device binding, never a signing key.</li>
+            </ul>
+          </article>
+
+          <article class="doc-block" id="faq">
+            <h2 data-i18n="docs.faqTitle">Quick answers</h2>
+            <div class="faq mt-24">
+              <details>
+                <summary data-i18n="docs.faqQ1">Do I need Python?</summary>
+                <div class="answer"><p data-i18n="docs.faqA1"></p></div>
+              </details>
+              <details>
+                <summary data-i18n="docs.faqQ2">Is NEXUS open source?</summary>
+                <div class="answer"><p data-i18n="docs.faqA2"></p></div>
+              </details>
+              <details>
+                <summary data-i18n="docs.faqQ3">Where is the download?</summary>
+                <div class="answer"><p data-i18n="docs.faqA3"></p></div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div>
+            <h2 data-i18n="downloads.ctaTitle">Need a hand?</h2>
+            <p data-i18n="downloads.ctaLead">Installation steps, first-launch guidance and common fixes are documented. The Discord is the fastest place to ask.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="downloads.html"><span class="icon" data-icon="download"></span><span data-i18n="home.download">Download for Windows</span></a>
+            <a class="btn btn-discord" data-discord href="https://discord.com/invite/dYY4nZfuMd" target="_blank" rel="noopener noreferrer"><span class="icon" data-icon="discord"></span><span data-i18n="common.joinDiscord">Join Discord</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="NEXUS Game Booster home">
+            <img src="assets/img/logo.png" alt="" width="34" height="34">
+            <span class="brand-text"><span class="brand-name">NEXUS</span><span class="brand-sub">GAME BOOSTER</span></span>
+          </a>
+          <p data-i18n="common.footerAbout">NEXUS is an independent Windows performance suite for gamers who want to see what changed, measure the result and undo it cleanly.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.product">Product</h4>
+          <a href="features.html" data-i18n="footer.features">Features</a>
+          <a href="downloads.html" data-i18n="footer.download">Download NEXUS</a>
+          <a href="premium.html" data-i18n="footer.premium">Premium</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.resources">Resources</h4>
+          <a href="docs.html" data-i18n="footer.docs">Documentation</a>
+          <a href="downloads.html#previous" data-i18n="footer.allReleases">All releases</a>
+          <a href="support.html" data-i18n="footer.support">Support</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.community">Community</h4>
+          <a data-discord href="https://discord.com/invite/dYY4nZfuMd" target="_blank" rel="noopener noreferrer" data-i18n="footer.discord">Official Discord</a>
+          <a href="support.html#report" data-i18n="footer.bugReport">Report a bug</a>
+          <a href="https://github.com/asoala3/NEXUS-Website/releases" target="_blank" rel="noopener noreferrer" data-i18n="common.github">GitHub</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.copyright">© 2026 Nexus Labs. All rights reserved.</span>
+        <span class="legal"><span data-i18n="footer.disclaimer">NEXUS is an independent project and is not affiliated with Microsoft, Steam, Epic Games or GOG.</span><span data-i18n="footer.built">Built for Windows 10 and 11</span></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

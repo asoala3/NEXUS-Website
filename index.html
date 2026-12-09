@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEXUS Game Booster — Performance you can verify</title>
+  <meta name="description" content="A Windows gaming performance suite with real telemetry, reversible tuning, game discovery and honest reporting. Download NEXUS for Windows 10 and 11.">
+  <meta name="theme-color" content="#05070d">
+  <link rel="canonical" href="https://asoala3.github.io/NEXUS-Website/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NEXUS Game Booster">
+  <meta property="og:title" content="NEXUS Game Booster — Performance you can verify">
+  <meta property="og:description" content="Real telemetry, reversible tuning and honest reporting for Windows 10 and 11.">
+  <meta property="og:url" content="https://asoala3.github.io/NEXUS-Website/">
+  <meta property="og:image" content="https://asoala3.github.io/NEXUS-Website/assets/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NEXUS Game Booster — Performance you can verify">
+  <meta name="twitter:description" content="Real telemetry, reversible tuning and honest reporting for Windows 10 and 11.">
+  <meta name="twitter:image" content="https://asoala3.github.io/NEXUS-Website/assets/img/og-cover.png">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/img/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/icon-192.png">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search).get("lang");
+        var saved = localStorage.getItem("nexus.lang");
+        var lang = q === "ar" || q === "en" ? q : (saved === "ar" || saved === "en" ? saved : "en");
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      } catch (e) {}
+    })();
+  </script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/releases.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="NEXUS Game Booster home">
+        <img src="assets/img/logo.png" alt="" width="34" height="34">
+        <span class="brand-text"><span class="brand-name">NEXUS</span><span class="brand-sub">GAME BOOSTER</span></span>
+      </a>
+      <nav class="nav-links" id="site-nav" data-nav-links aria-label="Primary">
+        <a href="index.html" class="is-active" data-i18n="nav.home">Home</a>
+        <a href="features.html" data-i18n="nav.features">Features</a>
+        <a href="downloads.html" data-i18n="nav.downloads">Downloads</a>
+        <a href="premium.html" data-i18n="nav.premium">Premium</a>
+        <a href="docs.html" data-i18n="nav.docs">Docs</a>
+        <a href="support.html" data-i18n="nav.support">Support</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang-btn="ar" aria-pressed="false">العربية</button>
+        </div>
+        <a class="btn btn-primary btn-sm" href="downloads.html"><span class="icon" data-icon="download"></span><span data-i18n="nav.downloadBtn">Download</span></a>
+      </div>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy" data-reveal>
+            <span class="eyebrow"><span class="dot"></span><span data-i18n="home.eyebrow">Windows 10 / 11 · Real telemetry</span></span>
+            <h1 data-i18n="home.title">Performance you can verify.</h1>
+            <p class="lead" data-i18n="home.lead">NEXUS is a Windows gaming performance suite built around live system telemetry, reversible tuning and honest reporting. Boost your session, see exactly what changed, and restore everything with one click.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="downloads.html" data-release-cta>
+                <span class="icon" data-icon="download"></span>
+                <span data-i18n="home.download">Download for Windows</span>
+              </a>
+              <a class="btn btn-secondary" href="features.html">
+                <span class="icon" data-icon="grid"></span>
+                <span data-i18n="home.explore">Explore features</span>
+              </a>
+            </div>
+            <div class="hero-meta">
+              <span><span class="icon" data-icon="shield"></span><span data-i18n="home.metaFree">Free core available</span></span>
+              <span><span class="icon" data-icon="layers"></span><span data-i18n="home.metaLang">English + Arabic</span></span>
+              <span><span class="icon" data-icon="gauge"></span><span data-i18n="home.metaHonest">No invented FPS gains</span></span>
+              <span><span class="icon" data-icon="clock"></span><span data-i18n="common.latest">Latest stable</span>&nbsp;<strong data-release-version>…</strong></span>
+            </div>
+          </div>
+          <div class="hero-visual" data-reveal>
+            <div class="hero-shot">
+              <img src="assets/img/automation.png" alt="NEXUS Automation page showing profiles, scheduler and execution history" width="1166" height="824" loading="eager">
+            </div>
+            <div class="hero-float one"><span class="icon" data-icon="refresh"></span><span><strong data-i18n="home.trust2t">Reversible tuning</strong><br><span data-i18n="home.trust2d">Every change is recorded</span></span></div>
+            <div class="hero-float two"><span class="icon" data-icon="layers"></span><span><strong data-i18n="home.trust4t">Bilingual interface</strong><br><span data-i18n="home.trust4d">English and Arabic RTL</span></span></div>
+          </div>
+        </div>
+
+        <div class="trust-strip" data-reveal>
+          <div class="trust-inner">
+            <div class="trust-item"><span class="icon" data-icon="gauge"></span><span><strong data-i18n="home.trust1t">Live telemetry</strong><br><span data-i18n="home.trust1d">CPU, GPU, RAM, disk, latency</span></span></div>
+            <div class="trust-item"><span class="icon" data-icon="refresh"></span><span><strong data-i18n="home.trust2t">Reversible tuning</strong><br><span data-i18n="home.trust2d">Every change is recorded</span></span></div>
+            <div class="trust-item"><span class="icon" data-icon="gamepad"></span><span><strong data-i18n="home.trust3t">Game discovery</strong><br><span data-i18n="home.trust3d">Steam, Epic and GOG</span></span></div>
+            <div class="trust-item"><span class="icon" data-icon="layers"></span><span><strong data-i18n="home.trust4t">Bilingual interface</strong><br><span data-i18n="home.trust4d">English and Arabic RTL</span></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="copy">
+            <span class="eyebrow"><span class="dot"></span><span data-i18n="home.capEyebrow">Capabilities</span></span>
+            <h2 data-i18n="home.capTitle">One suite for the whole session.</h2>
+            <p class="lead" data-i18n="home.capLead">Monitor the machine, tune it with a profile, launch the game and read the result. Every control in NEXUS is connected to a real Windows API and every tuning step can be undone.</p>
+          </div>
+          <a class="btn btn-ghost" href="features.html"><span data-i18n="home.capAll">See every feature</span><span class="icon icon-arrow" data-icon="arrow"></span></a>
+        </div>
+        <div class="grid-3">
+          <article class="card" data-reveal>
+            <span class="icon-box"><span class="icon" data-icon="gauge"></span></span>
+            <h3 data-i18n="home.cap1t">Live system telemetry</h3>
+            <p data-i18n="home.cap1d">CPU, GPU, RAM, disk, network, latency, temperatures and a weighted performance index from real sensors.</p>
+          </article>
+          <article class="card" data-reveal>
+            <span class="icon-box"><span class="icon" data-icon="bolt"></span></span>
+            <h3 data-i18n="home.cap2t">One-click Game Boost</h3>
+            <p data-i18n="home.cap2d">Game Mode, power plan, RAM working-set trim, visual effects and optional network tuning in one reversible pass.</p>
+          </article>
+          <article class="card" data-reveal>
+            <span class="icon-box"><span class="icon" data-icon="sliders"></span></span>
+            <h3 data-i18n="home.cap3t">Profiles and Game Mode</h3>
+            <p data-i18n="home.cap3d">Safe, Balanced and Maximum presets, plus custom profiles that keep your preferred tuning for each game.</p>
+          </article>
+          <article class="card" data-reveal>
+            <span class="icon-box"><span class="icon" data-icon="gamepad"></span></span>
+            <h3 data-i18n="home.cap4t">Game library</h3>
+            <p data-i18n="home.cap4d">Discovers games from Steam, Epic and GOG libraries, running processes and manual entries, then boosts and launches.</p>
+          </article>
+          <article class="card" data-reveal>
+            <span class="icon-box"><span class="icon" data-icon="rocket"></span></span>
+            <h3 data-i18n="home.cap5t">Startup manager</h3>
+            <p data-i18n="home.cap5d">Review Run-key and Startup-folder entries and disable or re-enable them with a reversible change.</p>
+          </article>
+          <article class="card" data-reveal>
+            <span class="icon-box"><span class="icon" data-icon="layers"></span></span>
+            <h3 data-i18n="home.cap6t">Tools and overlay</h3>
+            <p data-i18n="home.cap6d">PresentMon FPS capture, ping monitor, process suspend, RAM cleanup and an always-on-top desktop overlay.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-line">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="copy">
+            <span class="eyebrow"><span class="dot"></span><span data-i18n="home.shotsEyebrow">Inside NEXUS</span></span>
+            <h2 data-i18n="home.shotsTitle">Real screens, not renders.</h2>
+            <p class="lead" data-i18n="home.shotsLead">These screenshots are taken from the actual application running on Windows. No invented dashboards, no simulated frame rates.</p>
+          </div>
+        </div>
+        <div class="shots" data-reveal>
+          <figure class="shot">
+            <img src="assets/img/automation.png" alt="NEXUS Automation page with game profiles and a schedule" width="1166" height="824" loading="lazy">
+            <figcaption><span class="icon" data-icon="clock"></span><span data-i18n="home.shot1">Automation profiles, scheduler and verified execution history</span></figcaption>
+          </figure>
+          <div class="stack-col">
+            <figure class="shot">
+              <img src="assets/img/personalization.png" alt="NEXUS Personalization page with five themes and layout editor" width="1750" height="1100" loading="lazy">
+              <figcaption><span class="icon" data-icon="wand"></span><span data-i18n="home.shot2">Theme gallery and dashboard layout editor</span></figcaption>
+            </figure>
+            <figure class="shot">
+              <img src="assets/img/compatibility.png" alt="NEXUS Settings page showing stored-data compatibility" width="1750" height="1100" loading="lazy">
+              <figcaption><span class="icon" data-icon="shield"></span><span data-i18n="home.shot3">Stored-data compatibility and maintenance controls</span></figcaption>
+            </figure>
+          </div>
+        </div>
+        <figure class="shot mt-16" data-reveal>
+          <img src="assets/img/dashboard-ar.png" alt="NEXUS Arabic dashboard with live CPU, GPU, memory and disk telemetry" width="1750" height="1100" loading="lazy">
+          <figcaption><span class="icon" data-icon="layers"></span><span data-i18n="home.shot4">Arabic RTL interface with live sensor telemetry</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-line">
+      <div class="container">
+        <div class="grid-2" style="align-items:center;gap:48px">
+          <div data-reveal>
+            <span class="eyebrow"><span class="dot"></span><span data-i18n="home.restoreEyebrow">Reversible by design</span></span>
+            <h2 class="mt-16" data-i18n="home.restoreTitle">Tuned. Recorded. Reversible.</h2>
+            <p class="lead mt-16" data-i18n="home.restoreLead">NEXUS captures the previous state before it changes anything: power plan, registry values, process priorities and network flags. The Boost page exposes a single Restore action.</p>
+          </div>
+          <div class="grid-3" style="grid-template-columns:1fr">
+            <article class="card" data-reveal>
+              <span class="icon-box"><span class="icon" data-icon="bolt"></span></span>
+              <h3 data-i18n="home.step1t">Apply a profile</h3>
+              <p data-i18n="home.step1d">Choose Safe, Balanced, Maximum or a custom profile and run Boost.</p>
+            </article>
+            <article class="card" data-reveal>
+              <span class="icon-box"><span class="icon" data-icon="chart"></span></span>
+              <h3 data-i18n="home.step2t">Read the result</h3>
+              <p data-i18n="home.step2d">See before/after metrics, per-step status and a session report.</p>
+            </article>
+            <article class="card" data-reveal>
+              <span class="icon-box"><span class="icon" data-icon="refresh"></span></span>
+              <h3 data-i18n="home.step3t">Restore anytime</h3>
+              <p data-i18n="home.step3d">One click returns the saved values and removes the active snapshot.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-line">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="copy">
+            <span class="eyebrow"><span class="dot"></span><span data-i18n="home.compareEyebrow">Plans</span></span>
+            <h2 data-i18n="home.compareTitle">Free core. Premium depth.</h2>
+            <p class="lead" data-i18n="home.compareLead">The monitoring, boost and gaming tools are free. Premium adds automation, deeper analysis, longer history and personalization. Start with a 7-day in-app trial.</p>
+          </div>
+          <a class="btn btn-ghost" href="premium.html"><span data-i18n="common.getPremium">Explore Premium</span><span class="icon icon-arrow" data-icon="arrow"></span></a>
+        </div>
+        <table class="compare" data-reveal>
+          <thead>
+            <tr>
+              <th scope="col" data-i18n="home.compareFeature">Capability</th>
+              <th scope="col" data-i18n="home.compareFree">Free</th>
+              <th scope="col" class="premium-col" data-i18n="home.comparePremium">Premium</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="row-label" data-i18n="home.row1">Live telemetry and boost</td><td class="check">✓</td><td class="check">✓</td></tr>
+            <tr><td class="row-label" data-i18n="home.row2">Game library and startup manager</td><td class="check">✓</td><td class="check">✓</td></tr>
+            <tr><td class="row-label" data-i18n="home.row3">Tools, overlay and basic reports</td><td class="check">✓</td><td class="check">✓</td></tr>
+            <tr><td class="row-label" data-i18n="home.row4">Automation profiles</td><td class="cross">—</td><td class="check">✓</td></tr>
+            <tr><td class="row-label" data-i18n="home.row5">Scheduler and game-launch rules</td><td class="cross">—</td><td class="check">✓</td></tr>
+            <tr><td class="row-label" data-i18n="home.row6">Bottleneck analysis</td><td class="cross">—</td><td class="check">✓</td></tr>
+            <tr><td class="row-label" data-i18n="home.row7">Extended history and insights</td><td class="cross">—</td><td class="check">✓</td></tr>
+            <tr><td class="row-label" data-i18n="home.row8">HTML performance reports</td><td class="cross">—</td><td class="check">✓</td></tr>
+            <tr><td class="row-label" data-i18n="home.row9">Themes, layouts and portability</td><td class="cross">—</td><td class="check">✓</td></tr>
+            <tr><td class="row-label" data-i18n="home.row10">Priority background process control</td><td class="cross">—</td><td class="check">✓</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section section-line">
+      <div class="container">
+        <div class="grid-2" style="gap:48px;align-items:start">
+          <div data-reveal>
+            <span class="eyebrow"><span class="dot"></span><span data-i18n="home.faqEyebrow">FAQ</span></span>
+            <h2 class="mt-16" data-i18n="home.faqTitle">Straight answers.</h2>
+            <p class="lead mt-16" data-i18n="home.faqLead">The same rules the app follows: measure what is real and never promise a number that was not observed.</p>
+            <a class="btn btn-secondary mt-24" href="docs.html"><span class="icon" data-icon="book"></span><span data-i18n="home.allFaq">Read all documentation</span></a>
+          </div>
+          <div class="faq" data-reveal>
+            <details>
+              <summary data-i18n="home.q1">Is NEXUS free?</summary>
+              <div class="answer"><p data-i18n="home.a1"></p></div>
+            </details>
+            <details>
+              <summary data-i18n="home.q2">Does NEXUS guarantee more FPS?</summary>
+              <div class="answer"><p data-i18n="home.a2"></p></div>
+            </details>
+            <details>
+              <summary data-i18n="home.q3">Which Windows versions are supported?</summary>
+              <div class="answer"><p data-i18n="home.a3"></p></div>
+            </details>
+            <details>
+              <summary data-i18n="home.q4">How do I get Premium?</summary>
+              <div class="answer"><p data-i18n="home.a4"></p></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div>
+            <h2 data-i18n="home.ctaTitle">Ready to run a cleaner session?</h2>
+            <p data-i18n="home.ctaLead">Download the current Windows build, or read the documentation first. Either way, you will know exactly what NEXUS did.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="downloads.html"><span class="icon" data-icon="download"></span><span data-i18n="home.ctaDownload">Download NEXUS</span></a>
+            <a class="btn btn-discord" data-discord href="https://discord.com/invite/dYY4nZfuMd" target="_blank" rel="noopener noreferrer"><span class="icon" data-icon="discord"></span><span data-i18n="common.joinDiscord">Join Discord</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="NEXUS Game Booster home">
+            <img src="assets/img/logo.png" alt="" width="34" height="34">
+            <span class="brand-text"><span class="brand-name">NEXUS</span><span class="brand-sub">GAME BOOSTER</span></span>
+          </a>
+          <p data-i18n="common.footerAbout">NEXUS is an independent Windows performance suite for gamers who want to see what changed, measure the result and undo it cleanly.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.product">Product</h4>
+          <a href="features.html" data-i18n="footer.features">Features</a>
+          <a href="downloads.html" data-i18n="footer.download">Download NEXUS</a>
+          <a href="premium.html" data-i18n="footer.premium">Premium</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.resources">Resources</h4>
+          <a href="docs.html" data-i18n="footer.docs">Documentation</a>
+          <a href="downloads.html#previous" data-i18n="footer.allReleases">All releases</a>
+          <a href="support.html" data-i18n="footer.support">Support</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.community">Community</h4>
+          <a data-discord href="https://discord.com/invite/dYY4nZfuMd" target="_blank" rel="noopener noreferrer" data-i18n="footer.discord">Official Discord</a>
+          <a href="support.html#report" data-i18n="footer.bugReport">Report a bug</a>
+          <a href="https://github.com/asoala3/NEXUS-Website/releases" target="_blank" rel="noopener noreferrer" data-i18n="common.github">GitHub</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.copyright">© 2026 Nexus Labs. All rights reserved.</span>
+        <span class="legal"><span data-i18n="footer.disclaimer">NEXUS is an independent project and is not affiliated with Microsoft, Steam, Epic Games or GOG.</span><span data-i18n="footer.built">Built for Windows 10 and 11</span></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Features — NEXUS Game Booster</title>
+  <meta name="description" content="Live telemetry, Game Boost, Game Mode, startup control, automation, bottleneck analysis, reports and personalization in one Windows suite.">
+  <meta name="theme-color" content="#05070d">
+  <link rel="canonical" href="https://asoala3.github.io/NEXUS-Website/features.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NEXUS Game Booster">
+  <meta property="og:title" content="Features — NEXUS Game Booster">
+  <meta property="og:description" content="Twelve connected tools built on real telemetry and reversible tuning.">
+  <meta property="og:url" content="https://asoala3.github.io/NEXUS-Website/features.html">
+  <meta property="og:image" content="https://asoala3.github.io/NEXUS-Website/assets/img/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/img/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/icon-192.png">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search).get("lang");
+        var saved = localStorage.getItem("nexus.lang");
+        var lang = q === "ar" || q === "en" ? q : (saved === "ar" || saved === "en" ? saved : "en");
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      } catch (e) {}
+    })();
+  </script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body data-page="features">
+  <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="NEXUS Game Booster home">
+        <img src="assets/img/logo.png" alt="" width="34" height="34">
+        <span class="brand-text"><span class="brand-name">NEXUS</span><span class="brand-sub">GAME BOOSTER</span></span>
+      </a>
+      <nav class="nav-links" id="site-nav" data-nav-links aria-label="Primary">
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="features.html" class="is-active" data-i18n="nav.features">Features</a>
+        <a href="downloads.html" data-i18n="nav.downloads">Downloads</a>
+        <a href="premium.html" data-i18n="nav.premium">Premium</a>
+        <a href="docs.html" data-i18n="nav.docs">Docs</a>
+        <a href="support.html" data-i18n="nav.support">Support</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang-btn="ar" aria-pressed="false">العربية</button>
+        </div>
+        <a class="btn btn-primary btn-sm" href="downloads.html"><span class="icon" data-icon="download"></span><span data-i18n="nav.downloadBtn">Download</span></a>
+      </div>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html" data-i18n="nav.home">Home</a><span class="sep">/</span><span data-i18n="nav.features">Features</span></nav>
+        <span class="eyebrow"><span class="dot"></span><span data-i18n="features.eyebrow">The suite</span></span>
+        <h1 class="mt-16" data-i18n="features.title">Everything in NEXUS.</h1>
+        <p class="lead mt-16" data-i18n="features.lead">Twelve connected tools that share the same telemetry, the same restore snapshot and the same rule: if a sensor is unavailable, say so.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="downloads.html"><span class="icon" data-icon="download"></span><span data-i18n="features.heroDownload">Download for Windows</span></a>
+          <a class="btn btn-secondary" href="docs.html"><span class="icon" data-icon="book"></span><span data-i18n="features.heroDocs">Read the docs</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="grid-3">
+          <article class="card" data-reveal>
+            <span class="icon-box"><span class="icon" data-icon="gauge"></span></span>
+            <span class="pill neutral" data-i18n="features.tierFree">Free</span>
+            <h3 class="mt-16" data-i18n="features.f1t">CPU, GPU, RAM and disk monitoring</h3>
+            <p data-i18n="features.f1d">Live load, clocks, VRAM, temperatures, disk throughput, network rate and latency. NVIDIA metrics come from NVML; unavailable sensors report N/A.</p>
+          </article>
+          <article class="card" data-reveal>
+            <span class="icon-box"><span class="icon" data-icon="bolt"></span></span>
+            <span class="pill neutral" data-i18n="features.tierFree">Free</span>
+            <h3 class="mt-16" data-i18n="features.f2t">Game Boost</h3>
+            <p data-i18n="features.f2d">A step-by-step tuning pass with live progress and per-step results. Safe, Balanced and Maximum profiles are included.</p>
+          </article>
+          <article class="card" data-reveal>
+            <span class="icon-box"><span class="icon" data-icon="gamepad"></span></span>
+            <span class="pill neutral" data-i18n="features.tierFree">Free</span>
+            <h3 class="mt-16" data-i18n="features.f3t">Game Mode</h3>
+            <p data-i18n="features.f3d">Adjusts Windows background-capture behavior for the session, then restores it with the rest of your tuning snapshot.</p>
+          </article>
+          <article class="card" data-reveal>
+            <span class="icon-box"><span class="icon" data-icon="rocket"></span></span>
+            <span class="pill neutral" data-i18n="features.tierFree">Free</span>
+            <h3 class="mt-16" data-i18n="features.f4t">Startup Manager</h3>
+            <p data-i18n="features.f4d">Lists Run-key and Startup-folder entries with reversible enable/disable controls. Nothing is deleted.</p>
+          </article>
+          <article class="card" data-reveal>
+            <span class="icon-box"><span class="icon" data-icon="chart"></span></span>
+            <span class="pill neutral" data-i18n="features.tierFree">Free</span>
+            <h3 class="mt-16" data-i18n="features.f5t">Performance telemetry</h3>
+            <p data-i18n="features.f5d">A weighted performance index built from the same live metrics, with history and before/after comparisons.</p>
+          </article>
+          <article class="card" data-reveal>
+            <span class="icon-box"><span class="icon" data-icon="alert"></span></span>
+            <span class="pill" data-i18n="features.tierPremium">Premium</span>
+            <h3 class="mt-16" data-i18n="features.f6t">Bottleneck Analyzer</h3>
+            <p data-i18n="features.f6d">Premium analysis flags CPU saturation, memory pressure, GPU limits and disk contention from observed session data.</p>
+          </article>
+          <article class="card" data-reveal>
+            <span class="icon-box"><span class="icon" data-icon="clock"></span></span>
+            <span class="pill" data-i18n="features.tierPremium">Premium</span>
+            <h3 class="mt-16" data-i18n="features.f7t">Automation profiles</h3>
+            <p data-i18n="features.f7d">Premium profiles apply selected tuning when a game starts or exits, with verified actions and an execution history.</p>
+          </article>
+          <article class="card" data-reveal>
+            <span class="icon-box"><span class="icon" data-icon="spark"></span></span>
+            <span class="pill" data-i18n="features.tierPremium">Premium</span>
+            <h3 class="mt-16" data-i18n="features.f8t">Scheduler</h3>
+            <p data-i18n="features.f8d">Premium schedule rules run a chosen profile at a set time, alongside launch and exit triggers.</p>
+          </article>
+          <article class="card" data-reveal>
+            <span class="icon-box"><span class="icon" data-icon="chart"></span></span>
+            <span class="pill" data-i18n="features.tierPremium">Premium</span>
+            <h3 class="mt-16" data-i18n="features.f9t">Reports</h3>
+            <p data-i18n="features.f9d">Session totals, measured before/after tables and an HTML export. Advanced reporting is a Premium capability.</p>
+          </article>
+          <article class="card" data-reveal>
+            <span class="icon-box"><span class="icon" data-icon="wand"></span></span>
+            <span class="pill" data-i18n="features.tierPremium">Premium</span>
+            <h3 class="mt-16" data-i18n="features.f10t">Personalization</h3>
+            <p data-i18n="features.f10d">Five themes, accent and density controls, saved dashboard layouts and settings portability. Premium unlocks the full editor.</p>
+          </article>
+          <article class="card" data-reveal>
+            <span class="icon-box"><span class="icon" data-icon="gamepad"></span></span>
+            <span class="pill neutral" data-i18n="features.tierFree">Free</span>
+            <h3 class="mt-16" data-i18n="features.f11t">Game library</h3>
+            <p data-i18n="features.f11d">Scans Steam, Epic and GOG libraries plus running processes, supports manual entries, and can boost before launching a game.</p>
+          </article>
+          <article class="card" data-reveal>
+            <span class="icon-box"><span class="icon" data-icon="chip"></span></span>
+            <span class="pill neutral" data-i18n="features.tierFree">Free</span>
+            <h3 class="mt-16" data-i18n="features.f12t">Hardware inventory</h3>
+            <p data-i18n="features.f12d">CPU, GPU, motherboard, RAM, disks and OS details collected from Windows, with no fabricated values.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-line">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="copy">
+            <span class="eyebrow"><span class="dot"></span><span data-i18n="features.notTitle">What NEXUS does not do</span></span>
+            <h2 data-i18n="features.notLead">The limits are part of the product. These are deliberate.</h2>
+          </div>
+        </div>
+        <div class="grid-2">
+          <article class="card" data-reveal><span class="icon-box"><span class="icon" data-icon="shield"></span></span><p data-i18n="features.not1">It does not invent FPS gains or synthetic benchmark scores.</p></article>
+          <article class="card" data-reveal><span class="icon-box"><span class="icon" data-icon="lock"></span></span><p data-i18n="features.not2">It does not disable Microsoft Defender, Windows Update or security services.</p></article>
+          <article class="card" data-reveal><span class="icon-box"><span class="icon" data-icon="memory"></span></span><p data-i18n="features.not3">It does not close your applications during RAM cleanup; it only trims working sets.</p></article>
+          <article class="card" data-reveal><span class="icon-box"><span class="icon" data-icon="refresh"></span></span><p data-i18n="features.not4">It does not hide changes. Every applied step is recorded and reversible.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div>
+            <h2 data-i18n="features.ctaTitle">See it on your own machine.</h2>
+            <p data-i18n="features.ctaLead">The current Windows build is published through GitHub Releases. If no release is live yet, the download page says so plainly.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="downloads.html"><span class="icon" data-icon="download"></span><span data-i18n="features.ctaDownload">Go to downloads</span></a>
+            <a class="btn btn-discord" data-discord href="https://discord.com/invite/dYY4nZfuMd" target="_blank" rel="noopener noreferrer"><span class="icon" data-icon="discord"></span><span data-i18n="common.joinDiscord">Join Discord</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="NEXUS Game Booster home">
+            <img src="assets/img/logo.png" alt="" width="34" height="34">
+            <span class="brand-text"><span class="brand-name">NEXUS</span><span class="brand-sub">GAME BOOSTER</span></span>
+          </a>
+          <p data-i18n="common.footerAbout">NEXUS is an independent Windows performance suite for gamers who want to see what changed, measure the result and undo it cleanly.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.product">Product</h4>
+          <a href="features.html" data-i18n="footer.features">Features</a>
+          <a href="downloads.html" data-i18n="footer.download">Download NEXUS</a>
+          <a href="premium.html" data-i18n="footer.premium">Premium</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.resources">Resources</h4>
+          <a href="docs.html" data-i18n="footer.docs">Documentation</a>
+          <a href="downloads.html#previous" data-i18n="footer.allReleases">All releases</a>
+          <a href="support.html" data-i18n="footer.support">Support</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.community">Community</h4>
+          <a data-discord href="https://discord.com/invite/dYY4nZfuMd" target="_blank" rel="noopener noreferrer" data-i18n="footer.discord">Official Discord</a>
+          <a href="support.html#report" data-i18n="footer.bugReport">Report a bug</a>
+          <a href="https://github.com/asoala3/NEXUS-Website/releases" target="_blank" rel="noopener noreferrer" data-i18n="common.github">GitHub</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.copyright">© 2026 Nexus Labs. All rights reserved.</span>
+        <span class="legal"><span data-i18n="footer.disclaimer">NEXUS is an independent project and is not affiliated with Microsoft, Steam, Epic Games or GOG.</span><span data-i18n="footer.built">Built for Windows 10 and 11</span></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
